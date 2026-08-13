@@ -9,6 +9,8 @@ from google import genai
 from google.genai import types
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 # Cargar las variables de entorno desde el archivo .env
 load_dotenv()
 
