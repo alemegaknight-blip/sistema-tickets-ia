@@ -29,10 +29,11 @@ El sistema implementa un modelo relacional normalizado con las siguientes entida
 
 
 
-markdown## 📸 Demostración Visual del Sistema
+## 📸 Demostración Visual del Sistema
 
 ### Formulario de Registro con Clasificación de IA
-![Formulario de Tickets](Capturadelapagina(1).png)
+![Formulario de Tickets](Captura%20de%20la%20pagina(1).png)
 
 ### Panel de Control e Historial con Filtros
-![Panel de Control](Capturadelapagina(2).png)
+![Panel de Control](Captura%20de%20la%20pagina(2).png)
+
