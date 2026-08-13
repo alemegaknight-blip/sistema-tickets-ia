@@ -26,3 +26,13 @@ El sistema implementa un modelo relacional normalizado con las siguientes entida
 2. Crear un archivo `.env` con las credenciales correspondientes (`DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `GEMINI_API_KEY`).
 3. Instalar dependencias necesarias: `pip install -r requirements.txt`.
 4. Ejecutar la aplicación: `python -m streamlit run app.py`.
+
+
+
+markdown## 📸 Demostración Visual del Sistema
+
+### Formulario de Registro con Clasificación de IA
+![Formulario de Tickets](Capturadelapagina(1).png)
+
+### Panel de Control e Historial con Filtros
+![Panel de Control](Capturadelapagina(2).png)
